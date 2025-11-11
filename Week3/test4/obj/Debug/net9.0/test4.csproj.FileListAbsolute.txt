@@ -1,0 +1,15 @@
+/Users/rohanpoudel/ApplicationDevlopment/Week3/test4/bin/Debug/net9.0/test4
+/Users/rohanpoudel/ApplicationDevlopment/Week3/test4/bin/Debug/net9.0/test4.deps.json
+/Users/rohanpoudel/ApplicationDevlopment/Week3/test4/bin/Debug/net9.0/test4.runtimeconfig.json
+/Users/rohanpoudel/ApplicationDevlopment/Week3/test4/bin/Debug/net9.0/test4.dll
+/Users/rohanpoudel/ApplicationDevlopment/Week3/test4/bin/Debug/net9.0/test4.pdb
+/Users/rohanpoudel/ApplicationDevlopment/Week3/test4/obj/Debug/net9.0/test4.GeneratedMSBuildEditorConfig.editorconfig
+/Users/rohanpoudel/ApplicationDevlopment/Week3/test4/obj/Debug/net9.0/test4.AssemblyInfoInputs.cache
+/Users/rohanpoudel/ApplicationDevlopment/Week3/test4/obj/Debug/net9.0/test4.AssemblyInfo.cs
+/Users/rohanpoudel/ApplicationDevlopment/Week3/test4/obj/Debug/net9.0/test4.csproj.CoreCompileInputs.cache
+/Users/rohanpoudel/ApplicationDevlopment/Week3/test4/obj/Debug/net9.0/test4.sourcelink.json
+/Users/rohanpoudel/ApplicationDevlopment/Week3/test4/obj/Debug/net9.0/test4.dll
+/Users/rohanpoudel/ApplicationDevlopment/Week3/test4/obj/Debug/net9.0/refint/test4.dll
+/Users/rohanpoudel/ApplicationDevlopment/Week3/test4/obj/Debug/net9.0/test4.pdb
+/Users/rohanpoudel/ApplicationDevlopment/Week3/test4/obj/Debug/net9.0/test4.genruntimeconfig.cache
+/Users/rohanpoudel/ApplicationDevlopment/Week3/test4/obj/Debug/net9.0/ref/test4.dll
